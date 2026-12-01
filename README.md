@@ -4,6 +4,8 @@
 
 **读代码从这里开始。** 仓库根目录的 `run.py` 负责分发命令，五个时间窗的推进、排名冻结和反馈更新都在 `Polymer_Agentic_Ranking_Harness/run.py` 的 `study()`。逐文件索引列出了主控、工具、知识图谱、HPG 推理和评估各自的输入、输出和入口。[命令入口](run.py) · [五窗主循环](Polymer_Agentic_Ranking_Harness/run.py) · [逐文件索引](Polymer_Agentic_Ranking_Harness/README.md)
 
+**锂离子如何在候选材料中运动？** 同一项目的锂离子输运沙盒提供独立的 OpenMM 模拟入口。对于已有力场拓扑和平衡构型的干态聚醚配方，可以用它跟踪锂在同链位点间的移动、与链段的共同运动和不同链之间的交接。两个仓库在同一块看板上管理任务。[锂离子输运沙盒](https://github.com/JasonLiu2004/SPARK-Li-Transport-Sandbox) · [共享项目看板](https://github.com/users/JasonLiu2004/projects/1)
+
 ## 当前版本的模块图
 
 ```mermaid
